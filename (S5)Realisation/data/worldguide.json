@@ -1,12 +1,4 @@
 {
-  "links": [
-    { "nom": "Destination", "url": "#destination" },
-    { "nom": "About us", "url": "#why" },
-    { "nom": "Reviews", "url": "#reviews" }
-  ],
-
-
-
   "destinations": [
     {
       "id_destination": 1,
