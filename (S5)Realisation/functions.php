@@ -17,11 +17,38 @@ function get_destinations() {
 }
 
 function get_features() {
-    $donnees = charger_donnees_worldguide();
-    return $donnees['features'];
+    return [
+    [
+    'nom' => '✈ Explore',
+  'description' => 'Discover amazing destinations.'
+    ],
+    [
+    'nom' => '🌍 Discover',
+     'description' => 'Experience different cultures.'
+     ],
+  [
+ 'nom' => '♥ Enjoy',
+    'description' => 'Create unforgettable memories.'
+    ]
+    ];
 }
 
 function get_reviews() {
-    $donnees = charger_donnees_worldguide();
-    return $donnees['reviews'];
+    return [
+   [
+    'nom' => 'Amine',
+ 'pays' => 'Morocco',
+    'commentaire' => 'WorldGuide helped me discover new places.'
+    ],
+ [
+  'nom' => 'Sarah',
+  'pays' => 'France',
+  'commentaire' => 'The recommendations made exploring easier.'
+  ],
+ [
+  'nom' => 'Yuki',
+'pays' => 'Japan',
+    'commentaire' => 'I discovered amazing experiences.'
+    ]
+    ];
 }
