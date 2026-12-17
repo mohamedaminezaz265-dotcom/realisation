@@ -15,15 +15,15 @@ function get_links() {
     return [
  [
     'nom' => 'Destination',
-    'url' => '#destination'
+    'lien' => '#destination'
    ],
     [
   'nom' => 'About us',
- 'url' => '#why'
+ 'lien' => '#why'
  ],
    [
   'nom' => 'Reviews',
- 'url' => '#reviews'
+ 'lien' => '#reviews'
    ]
  ];
 }
