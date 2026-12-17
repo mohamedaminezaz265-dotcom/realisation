@@ -1,14 +1,11 @@
 <?php
 
-function charger_donnees_worldguide() {
-    $fichier = __DIR__ . '/data/worldguide.json';
-    $contenu_json = file_get_contents($fichier);
-    return json_decode($contenu_json, true);
-}
+
 
 function get_destinations() {
-    $donnees = charger_donnees_worldguide();
-    return $donnees['destinations'];
+    $donnees = file_get_contents(__DIR__ . "/data/worldguide.json");
+    $destinations = json_decode($donnees, true);
+    return $destinations;
 }
 
 function get_links() {
