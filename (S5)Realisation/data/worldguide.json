@@ -4,6 +4,9 @@
     { "nom": "About us", "url": "#why" },
     { "nom": "Reviews", "url": "#reviews" }
   ],
+
+
+
   "destinations": [
     {
       "id_destination": 1,
@@ -22,37 +25,6 @@
       "nom": "Paris",
       "image":"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400" ,
       "description": "Enjoy the beautiful streets of Paris."
-    }
-  ],
-  "features": [
-    {
-      "nom": "✈ Explore",
-      "description": "Discover amazing destinations."
-    },
-    {
-      "nom": "🌍 Discover",
-      "description": "Experience different cultures."
-    },
-    {
-      "nom": "♥ Enjoy",
-      "description": "Create unforgettable memories."
-    }
-  ],
-  "reviews": [
-    {
-      "nom": "Amine",
-      "pays": "Morocco",
-      "commentaire": "WorldGuide helped me discover new places."
-    },
-    {
-      "nom": "Sarah",
-      "pays": "France",
-      "commentaire": "The recommendations made exploring easier."
-    },
-    {
-      "nom": "Yuki",
-      "pays": "Japan",
-      "commentaire": "I discovered amazing experiences."
     }
   ]
 }
