@@ -1,22 +1,20 @@
-{
-  "destinations": [
-    {
-      "id_destination": 1,
-      "nom": "Marrakech",
-      "image": "https://images.unsplash.com/photo-1597212618440-806262de4f6b?w=400",
-      "description": "Discover the beauty of Marrakech."
-    },
-    {
-      "id_destination": 2,
-      "nom": "Tokyo",
-      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400",
-      "description": "Explore the amazing city of Tokyo."
-    },
-    {
-      "id_destination": 3,
-      "nom": "Paris",
-      "image":"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400" ,
-      "description": "Enjoy the beautiful streets of Paris."
-    }
-  ]
-}
+[
+  {
+    "id_destination": 1,
+    "nom": "Marrakech",
+    "image": "https://images.unsplash.com/photo-1597212618440-806262de4f6b?w=400",
+    "description": "Discover the beauty of Marrakech."
+  },
+  {
+    "id_destination": 2,
+    "nom": "Tokyo",
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400",
+    "description": "Explore the amazing city of Tokyo."
+  },
+  {
+    "id_destination": 3,
+    "nom": "Paris",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400",
+    "description": "Enjoy the beautiful streets of Paris."
+  }
+]
