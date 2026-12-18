@@ -1,6 +1,5 @@
+
 <?php
-
-
 
 function get_destinations() {
     $donnees = file_get_contents(__DIR__ . "/data/worldguide.json");
@@ -10,36 +9,38 @@ function get_destinations() {
 
 function get_links() {
     return [
- [
-    'nom' => 'Destination',
-    'lien' => '#destination'
-   ],
-    [
-  'nom' => 'About us',
- 'lien' => '#why'
- ],
-   [
-  'nom' => 'Reviews',
- 'lien' => '#reviews'
-   ]
- ];
+        [
+            'nom' => 'Home',
+            'lien' => '#hero'
+        ],
+        [
+            'nom' => 'Destinations',
+            'lien' => '#destination'
+        ],
+        [
+            'nom' => 'About us',
+            'lien' => '#why'
+        ],
+        [
+            'nom' => 'Reviews',
+            'lien' => '#reviews'
+        ]
+    ];
 }
-
-
 
 function get_features() {
     return [
         [
-            'nom' => '✈ Explore',
-            'description' => 'Discover amazing destinations.'
+            'nom' => 'Explore',
+            'description' => 'Discover amazing destinations around the world.'
         ],
         [
-            'nom' => '🌍 Discover',
-            'description' => 'Experience different cultures.'
+            'nom' => 'Discover',
+            'description' => 'Experience different cultures and traditions.'
         ],
         [
-            'nom' => '♥ Enjoy',
-            'description' => 'Create unforgettable memories.'
+            'nom' => 'Enjoy',
+            'description' => 'Create unforgettable travel memories.'
         ]
     ];
 }
